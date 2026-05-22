@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env.local
+*.egg-info/
+.pytest_cache/
+.DS_Store
